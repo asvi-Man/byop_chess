@@ -62,13 +62,13 @@ Baseline: 5.28M parameters (6 layers, 256-dim, 8 heads), trained for 60 minutes 
 
 ## Next steps
 
-- [ ] Fix the action-accuracy metric
-- [ ] Retrain the baseline on data grouped by position (all legal moves per position), for longer
-- [ ] Re-run the zero-shot Chess960 evaluation with the stronger baseline
-- [ ] Fine-tune on the Chess960 dataset (Chess960 only vs mixed data)
-- [ ] Linear probes and piece-square heatmaps (RQ3)
-- [ ] Scaling comparison (RQ1)
-- [ ] Distillation (RQ4), if time allows
+-  Fix the action-accuracy metric
+-  Retrain the baseline on data grouped by position (all legal moves per position), for longer
+-  Re-run the zero-shot Chess960 evaluation with the stronger baseline
+-  Fine-tune on the Chess960 dataset (Chess960 only vs mixed data)
+-  Linear probes and piece-square heatmaps (RQ3)
+-  Scaling comparison (RQ1)
+-  Distillation (RQ4), if time allows
 
 ## Repository layout
 
@@ -99,4 +99,4 @@ Stockfish is used only offline, to label data and as a baseline opponent. It is 
 
 ## Author
 
-**Manasvi Khare**, Department of Earth Sciences, IIT Roorkee. BYOP 2026-27.
+**Manasvi Khare**, IIT Roorkee. BYOP 2026-27.
